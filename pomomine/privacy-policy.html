@@ -21,9 +21,8 @@
   /* 앱 설정에서 폰으로 여는 페이지다. 좁을 때 표가 글자 단위로 쪼개지지 않게 표 안에서만 넘긴다 */
   @media (max-width: 600px) {
     table { display: block; overflow-x: auto; }
-    table tbody, table tr { display: table; width: 100%; min-width: 460px; }
-    table.wide tbody, table.wide tr { min-width: 820px; }
-    table.wide tbody, table.wide tr { min-width: 820px; }
+    table tbody { display: table; width: 100%; min-width: 460px; }
+    table.wide tbody { min-width: 820px; }
     th, td { font-size: 0.88em; padding: 6px 8px; }
     body { margin: 24px auto; }
   }
