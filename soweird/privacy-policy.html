@@ -11,6 +11,8 @@
   table { border-collapse: collapse; width: 100%; margin: 1em 0; }
   th, td { border: 1px solid #ddd; padding: 8px 10px; text-align: left; font-size: 0.95em; }
   th { background: #f7f7f7; }
+  .scroll { overflow-x: auto; }
+  .scroll table { min-width: 640px; }
   a { color: #4a5cff; }
   .note { background: #fefce8; border-radius: 8px; padding: 12px 16px; font-size: 0.95em; }
   footer { margin-top: 3em; color: #888; font-size: 0.85em; border-top: 1px solid #eee; padding-top: 1em; }
@@ -79,6 +81,7 @@ Apple 로그인에서 <strong>「나의 이메일 가리기」</strong>를 고�
 
 <h2>5. 국외 이전</h2>
 <p>서비스 데이터는 회사가 직접 운영하는 <strong>일본 소재 서버</strong>에 저장합니다. 서비스 제공에 필요한 정보는 아래와 같이 국외로 이전됩니다. 이전 방법은 모두 암호화된 네트워크 전송입니다.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="국외 이전">
 <table>
 <tr><th>이전받는 자와 연락처</th><th>국가</th><th>항목</th><th>시기</th><th>이용 목적과 보유 기간</th></tr>
 <tr><td>블루베리스토어 (회사 직접 운영)<br>contact@blueberry-team.com</td><td>일본</td><td>익명 식별자, 닉네임, 출제 콘텐츠, 학습 기록, 신고·차단 기록, 알림 정보</td><td>서비스 이용 시</td><td>서비스 데이터 보관<br>3항의 기간</td></tr>
@@ -88,6 +91,7 @@ Apple 로그인에서 <strong>「나의 이메일 가리기」</strong>를 고�
 <tr><td>Cloudflare, Inc.<br>dpo@cloudflare.com</td><td>미국 등. 백업은 아시아·태평양 지역</td><td>IP 주소, 서버와 주고받는 정보, 서버 백업</td><td>서버 접속 시, 하루 1회 백업 시</td><td>접속 중계, 백업 보관<br>백업 30일. 접속 정보는 Cloudflare 개인정보처리방침의 기간</td></tr>
 <tr><td>Discord Inc.<br>privacy@discord.com</td><td>미국</td><td>출제한 단어, 닉네임, 언어, 획 수, 그린 시간</td><td>문제를 출제할 때</td><td>운영자 심사 알림<br>회사가 알림을 삭제할 때까지</td></tr>
 </table>
+</div>
 <p>국외 이전을 원하지 않으시면 앱에서 계정을 삭제하고 이용을 중단하시거나 11항의 문의처로 요청해 주십시오. 서버 저장과 인증에 필요한 이전을 거부하시면 서비스를 이용하실 수 없습니다. 기기 설정에서 알림을 끄셔도 다른 기능은 그대로 이용하실 수 있습니다.</p>
 
 <h2>6. 앱 접근 권한</h2>
