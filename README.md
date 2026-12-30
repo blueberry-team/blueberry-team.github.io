@@ -22,6 +22,8 @@
 
 루트 `index.html`은 전체 앱 목록 페이지.
 
+루트 `googlec050c9c694f7a1fc.html`은 Google Search Console 소유 확인 파일. 삭제하면 소유 확인이 해제되므로 유지.
+
 | 폴더 | 앱 |
 |---|---|
 | `beforebed` | 한판만 네크로맨서 |
