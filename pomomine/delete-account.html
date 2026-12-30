@@ -20,7 +20,7 @@
   section[hidden] { display: none; }
   @media (max-width: 600px) {
     table { display: block; overflow-x: auto; }
-    table tbody, table tr { display: table; width: 100%; min-width: 460px; }
+    table tbody { display: table; width: 100%; }
     th, td { font-size: 0.88em; padding: 6px 8px; }
     body { margin: 24px auto; }
   }
@@ -37,85 +37,94 @@
 <section id="ko">
 <h1>폰 대신 곡괭이 계정 삭제 안내</h1>
 <div class="note">
-게임 기록(캔 광물·마을·집중 기록)은 <strong>기기 안에만</strong> 있습니다. <strong>앱을 삭제하면 함께 지워집니다.</strong>
+캔 광물, 마을 단계, 집중 기록은 <strong>기기에만</strong> 저장되며, <strong>앱을 지우면 기기에서 삭제됩니다.</strong> 기기의 백업 기능을 켜 두신 경우 다시 설치할 때 복원될 수 있습니다.
 </div>
 
-<h2>1. 앱에서 바로 지우기</h2>
-<p>로그인을 하셨다면 앱의 <strong>설정 → 계정 → 계정 삭제</strong>에서 직접 지울 수 있습니다. 누르면 로그인 계정과 서버에 저장된 구매 연결 정보가 지워집니다.</p>
+<h2>1. 앱에서 삭제하기</h2>
+<p>로그인하신 상태에서 앱의 <strong>설정 → 계정 → 계정 삭제</strong>를 누르시면 회사 서버의 계정 정보가 바로 삭제되고, 구매 정보와 문의 내용은 계정과의 연결이 끊어집니다.</p>
+<p>로그인하신 지 오래된 경우에는 Google에 저장된 로그인 정보가 남을 수 있습니다. 아래 이메일로 요청하시면 삭제합니다.</p>
 
 <h2>2. 이메일로 요청하기</h2>
-<p>앱을 이미 지우셨거나 앱에서 지우기 어려우면 아래로 보내 주세요. 접수 후 영업일 기준 7일 이내에 처리합니다.</p>
+<p>앱을 이미 지우셨거나 앱에서 삭제하기 어려우시면 아래로 요청해 주십시오. 접수 후 영업일 기준 7일 이내에 처리합니다.</p>
 <p><a href="mailto:contact@blueberry-team.com?subject=폰 대신 곡괭이 계정 삭제 요청">contact@blueberry-team.com</a></p>
-<p>로그인에 사용한 계정(Google·Apple)을 함께 적어 주세요.</p>
+<p>로그인에 사용하신 계정(Google 또는 Apple)을 함께 적어 주십시오.</p>
 
-<h2>3. 지워지는 것</h2>
+<h2>3. 삭제되는 정보와 남는 정보</h2>
 <table>
-<tr><th>데이터</th><th>처리</th></tr>
-<tr><td>로그인 계정 식별자</td><td>삭제</td></tr>
-<tr><td>구매와 계정을 잇는 기록</td><td>삭제 (구매 자체는 스토어에 남습니다)</td></tr>
-<tr><td>설치·하루 첫 실행 기록</td><td>개인을 알아볼 수 없는 값이라 통계로만 남습니다</td></tr>
-<tr><td>기기 안의 게임 기록</td><td>앱을 지우면 함께 삭제</td></tr>
+<tr><th>정보</th><th>계정을 삭제하신 뒤</th></tr>
+<tr><td>계정 정보</td><td>삭제</td></tr>
+<tr><td>구매 정보</td><td>계정과의 연결만 삭제. 나머지는 구매하신 날부터 5년 보관</td></tr>
+<tr><td>문의 내용과 답장받을 이메일 주소</td><td>계정과의 연결만 삭제. 나머지는 문의하신 날부터 3년 보관</td></tr>
+<tr><td>설치 식별값, 기기 정보, 접속 국가</td><td>삭제를 요청하실 때까지 보관</td></tr>
+<tr><td>앱 이용 기록, 오류 기록, 업데이트 확인 기록</td><td>개인정보처리방침 3항의 기간 동안 보관</td></tr>
+<tr><td>서버 백업</td><td>30일 뒤 삭제</td></tr>
 </table>
-<p>관계 법령에 따라 보존이 필요한 정보는 해당 기간 동안 별도 보관 후 파기합니다.</p>
+<p>구매 정보와 환불, 오류 신고처럼 불만이나 분쟁과 관련된 문의는 법령에 따라 보관하므로 기간이 지난 뒤에 삭제합니다. 그 밖의 정보는 위 이메일로 삭제를 요청하실 수 있습니다. 업데이트 확인 기록은 특정 이용자의 기록만 찾아 삭제할 수 없습니다. 자세한 내용은 <a href="./privacy-policy.html?lang=ko">개인정보처리방침</a>에 있습니다.</p>
 
-<h2>4. 알아 두실 것</h2>
-<p>계정을 지워도 <strong>이미 결제한 「속도 3배」는 스토어에 남습니다.</strong> 같은 스토어 계정으로 다시 로그인하면 구매 복원으로 되살릴 수 있습니다. 환불을 원하시면 <a href="./refund.html">환불 안내</a>를 봐 주세요.</p>
+<h2>4. 구매하신 상품</h2>
+<p>계정을 삭제하셔도 <strong>구매하신 「속도 3배」는 스토어 계정에 남습니다.</strong> 같은 스토어 계정을 쓰시면 앱에서 구매를 복원하실 수 있습니다. 환불은 <a href="./refund.html">환불 안내</a>를 참고해 주십시오.</p>
 </section>
 
 <section id="en" hidden>
 <h1>Deleting your Pomomine account</h1>
 <div class="note">
-Your game records (ore, village, focus history) live <strong>only on your device</strong> and are removed when you delete the app.
+What you dig up, your village stage and your focus records are stored <strong>only on your device</strong>, and <strong>deleting the app deletes them from the device.</strong> If device backup is turned on, they may be restored when you reinstall the app.
 </div>
 
-<h2>1. From inside the app</h2>
-<p>If you signed in, go to <strong>Settings → Account → Delete account</strong>. This removes your sign-in account and the record that links your purchase to it.</p>
+<h2>1. In the app</h2>
+<p>While signed in, tap <strong>Settings → Account → Delete account</strong>. The account information on our server is deleted immediately, and your purchase information and enquiries are no longer linked to an account.</p>
+<p>If you signed in a long time ago, the sign-in information stored by Google may remain. We will delete it if you ask us at the email address below.</p>
 
 <h2>2. By email</h2>
-<p>If you already removed the app, email us. We process requests within 7 business days.</p>
+<p>If you have already deleted the app or cannot delete your account in the app, email us. We process requests within 7 business days.</p>
 <p><a href="mailto:contact@blueberry-team.com?subject=Pomomine account deletion">contact@blueberry-team.com</a></p>
 <p>Please tell us which account you signed in with (Google or Apple).</p>
 
-<h2>3. What is deleted</h2>
+<h2>3. What is deleted and what remains</h2>
 <table>
-<tr><th>Data</th><th>Handling</th></tr>
-<tr><td>Sign-in identifier</td><td>Deleted</td></tr>
-<tr><td>Link between your purchase and the account</td><td>Deleted (the purchase itself stays with the store)</td></tr>
-<tr><td>Install and daily-open records</td><td>Kept only as statistics that cannot identify you</td></tr>
-<tr><td>Game records on the device</td><td>Removed when you delete the app</td></tr>
+<tr><th>Information</th><th>After you delete your account</th></tr>
+<tr><td>Account information</td><td>Deleted</td></tr>
+<tr><td>Purchase information</td><td>Only the link to your account is deleted. The rest is kept for 5 years from the date of purchase</td></tr>
+<tr><td>Enquiries and reply email address</td><td>Only the link to your account is deleted. The rest is kept for 3 years from the date you contacted us</td></tr>
+<tr><td>Install ID, device information, country</td><td>Kept until you ask us to delete them</td></tr>
+<tr><td>App usage records, crash records, update check records</td><td>Kept for the periods in section 3 of the privacy policy</td></tr>
+<tr><td>Server backups</td><td>Deleted after 30 days</td></tr>
 </table>
-<p>Information we must keep by law is stored separately for the required period and then destroyed.</p>
+<p>We keep purchase information and enquiries about complaints or disputes, such as refunds and error reports, as required by law and delete them after these periods. You can ask us to delete the other information at the email address above. We cannot find and delete the update check records of one particular user. See the <a href="./privacy-policy.html?lang=en">privacy policy</a> for details.</p>
 
-<h2>4. Good to know</h2>
-<p>Deleting the account does not cancel a purchase — <strong>Triple speed stays with your store account</strong> and can be restored by signing in to the same store. For refunds see the <a href="./refund.html">refund guide</a>.</p>
+<h2>4. Your purchase</h2>
+<p>After you delete your account, <strong>the triple-speed item you bought stays with your store account.</strong> You can restore it in the app with the same store account. For refunds, see the <a href="./refund.html">refund guide</a>.</p>
 </section>
 
 <section id="ja" hidden>
 <h1>「スマホ置いて掘れ」アカウント削除のご案内</h1>
 <div class="note">
-ゲームの記録（掘った鉱石・村・集中の記録）は<strong>端末の中だけ</strong>にあり、<strong>アプリを削除すると一緒に消えます。</strong>
+掘ったもの、村の段階、集中の記録は<strong>端末にのみ</strong>保存され、<strong>アプリを削除すると端末から削除されます。</strong>端末のバックアップ機能を有効にしている場合、再インストール時に復元されることがあります。
 </div>
 
-<h2>1. アプリから削除する</h2>
-<p>ログインされている場合は、アプリの<strong>設定 → アカウント → アカウント削除</strong>から削除できます。ログインアカウントと、購入との紐づけ情報が削除されます。</p>
+<h2>1. アプリで削除する</h2>
+<p>ログインした状態で、アプリの<strong>設定 → アカウント → アカウント削除</strong>を押すと、当社サーバーのアカウント情報がすぐに削除され、購入情報とお問い合わせ内容はアカウントとのひもづけが解除されます。</p>
+<p>ログインから長い時間が経っている場合、Google に保存されたログイン情報が残ることがあります。以下のメールアドレスまでご依頼いただければ削除します。</p>
 
 <h2>2. メールで依頼する</h2>
-<p>すでにアプリを削除された場合は、下記までご連絡ください。受付後、営業日で7日以内に対応します。</p>
+<p>すでにアプリを削除された場合や、アプリでの削除が難しい場合は、以下までご依頼ください。受付後、7営業日以内に対応します。</p>
 <p><a href="mailto:contact@blueberry-team.com?subject=スマホ置いて掘れ アカウント削除のご依頼">contact@blueberry-team.com</a></p>
-<p>ログインに使用したアカウント（Google・Apple）をお書き添えください。</p>
+<p>ログインに使用したアカウント（Google または Apple）をお書き添えください。</p>
 
-<h2>3. 削除されるもの</h2>
+<h2>3. 削除される情報と残る情報</h2>
 <table>
-<tr><th>データ</th><th>取り扱い</th></tr>
-<tr><td>ログインアカウントの識別子</td><td>削除</td></tr>
-<tr><td>購入とアカウントの紐づけ記録</td><td>削除（購入自体はストアに残ります）</td></tr>
-<tr><td>インストール・1日1回の起動記録</td><td>個人を識別できない値のため統計としてのみ残ります</td></tr>
-<tr><td>端末内のゲーム記録</td><td>アプリの削除と同時に消えます</td></tr>
+<tr><th>情報</th><th>アカウント削除後</th></tr>
+<tr><td>アカウント情報</td><td>削除</td></tr>
+<tr><td>購入情報</td><td>アカウントとのひもづけのみ削除。その他は購入日から5年保存</td></tr>
+<tr><td>お問い合わせ内容と返信用メールアドレス</td><td>アカウントとのひもづけのみ削除。その他はお問い合わせの日から3年保存</td></tr>
+<tr><td>インストールID、端末情報、接続国</td><td>削除のご依頼を受けるまで保存</td></tr>
+<tr><td>アプリの利用記録、エラー記録、アップデート確認記録</td><td>プライバシーポリシー第3項の期間保存</td></tr>
+<tr><td>サーバーのバックアップ</td><td>30日後に削除</td></tr>
 </table>
-<p>法令により保存が必要な情報は、期間中は別途保管したうえで破棄します。</p>
+<p>購入情報と、返金や不具合の報告など苦情または紛争に関するお問い合わせは、法令により保存し、期間が過ぎてから削除します。その他の情報は、上記のメールアドレスまで削除をご依頼いただけます。アップデート確認記録は、特定の利用者の記録だけを探して削除することはできません。詳しくは<a href="./privacy-policy.html?lang=ja">プライバシーポリシー</a>をご覧ください。</p>
 
-<h2>4. ご注意</h2>
-<p>アカウントを削除しても<strong>購入済みの「速さ3倍」はストアに残ります。</strong>同じストアアカウントで再度ログインすれば購入の復元でご利用いただけます。返金をご希望の場合は<a href="./refund.html">返金のご案内</a>をご覧ください。</p>
+<h2>4. 購入された商品</h2>
+<p>アカウントを削除しても、<strong>購入済みの「速さ3倍」はストアアカウントに残ります。</strong>同じストアアカウントをお使いであれば、アプリで購入を復元できます。返金については<a href="./refund.html">返金のご案内</a>をご覧ください。</p>
 </section>
 
 <footer>
